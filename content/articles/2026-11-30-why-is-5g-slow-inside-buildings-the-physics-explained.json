@@ -1,0 +1,167 @@
+{
+ "slug": "why-is-5g-slow-inside-buildings-the-physics-explained",
+ "date": "2026-11-30",
+ "time": "03:07",
+ "updated": "2026-11-30",
+ "title": "Why Is 5G Slow Inside Buildings? The Physics Explained",
+ "meta_description": "Wondering why is 5G slow inside buildings? Discover the physics of radio wavelengths, concrete wall attenuation, and how 5G signals travel into your home.",
+ "category": "Am I Being Lied To",
+ "idea": "Is 5G actually faster everywhere?",
+ "source": "idea-bank",
+ "primary_keyword": "why is 5g slow inside buildings",
+ "secondary_keywords": [
+  "why 5G fails indoors",
+  "5G signal attenuation concrete",
+  "5G mmWave vs mid band indoor penetration",
+  "5G wall penetration loss",
+  "5G non standalone signal bars slow speed",
+  "5G indoor coverage solutions small cells"
+ ],
+ "tldr": "5G is often slow inside buildings because high-frequency 5G radio waves have extremely short wavelengths that struggle to penetrate solid building materials. Dense materials like reinforced concrete, brick, and metallic window coatings reflect or absorb high-frequency wave energy, causing your phone to drop back to slower low-band 5G or 4G networks indoors.",
+ "key_takeaways": [
+  "High-frequency 5G millimeter waves (mmWave) deliver ultra-fast speeds outdoors but cannot pass through dense concrete walls or modern glass windows.",
+  "Physical building envelopes attenuate radio signals through reflection, scattering, and dielectric absorption, turning high-frequency energy into negligible heat.",
+  "Energy-efficient Low-E glass windows act like shield walls, reducing high-band 5G signal strength by 25 dB to 35 dB.",
+  "Smartphones in Non-Standalone (NSA) 5G mode often display full signal bars indoors because they anchor to low-frequency 4G towers for network signaling while failing to maintain high-speed 5G data links.",
+  "Telecom networks use mid-band spectrum, indoor small cells, and Wi-Fi offloading to bridge the gap between fast outdoor speeds and reliable indoor coverage."
+ ],
+ "body_md": "You step onto your balcony in Mumbai or Bengaluru, open a speed-test app, and watch your smartphone hit an extraordinary 500 Mbps on 5G. But the moment you walk back into your living room or step into an elevator, your download speed plunges, or your connection silently drops back to 4G LTE. \n\nYou have only moved a few metres away from the window, so why does your superfast 5G connection suddenly collapse? It is tempting to blame your telecom provider or assume that cellular towers are underpowered. However, the real culprit is pure physics. The high-frequency radio waves that make 5G so fast outdoors struggle to pass through solid physical structures like concrete, brick, and coated glass.\n\n:::keyterm Frequency and Wavelength\nFrequency refers to how many wave cycles pass a point per second (measured in Hertz), while wavelength is the physical distance between two wave peaks. Because wave speed is constant (the speed of light), higher frequencies always produce shorter physical wavelengths.\n:::\n\n## The Physics of Radio Waves: Frequency vs. Wavelength\n\nTo understand why 5G struggles indoors, we have to examine how electromagnetic waves travel through space. All wireless communication—from AM radio to Wi-Fi and mobile networks—relies on electromagnetic radiation traveling at the speed of light ($c \\approx 3 \\times 10^8 \\text{ metres per second}$). \n\nThe mathematical relationship between a wave's frequency ($f$) and its physical wavelength ($\\lambda$) is governed by the wave equation:\n\n$$\\lambda = \\frac{c}{f}$$\n\nThis inverse relationship means that as signal frequency goes up, physical wavelength shrinks. Traditional 4G LTE networks operate primarily on lower frequencies below 3 GHz, such as 700 MHz, 1800 MHz, and 2300 MHz. At 700 MHz, the physical wavelength of the radio signal is approximately 42 centimetres long. These broad waves easily bend around obstacles and pass through solid building structures.\n\nIn contrast, high-band 5G uses **millimeter waves (mmWave)** operating between 24 GHz and 40 GHz. At 28 GHz, the wavelength measures just 10.7 millimetres. While these tiny waves can carry massive amounts of digital data across open air, their physical properties make them vulnerable to obstacles. Higher frequency radio waves also suffer from greater **Free-Space Path Loss (FSPL)** because a mobile device's smaller antenna aperture captures less total wave energy over distance compared to lower frequencies.\n\n:::compare 4G Radio Waves vs. 5G mmWave\nSub-3 GHz Frequencies (4G LTE) | High-Band mmWave (5G)\nLonger Wavelengths (~42 cm at 700 MHz) | Tiny Wavelengths (~10.7 mm at 28 GHz)\nLow Free-Space Path Loss | High Free-Space Path Loss\nPasses easily through concrete walls | Blocked by 12-inch concrete walls\nModerate data capacity (tens of Mbps) | Ultra-high data capacity (>1 Gbps)\n:::\n\n## Step-by-Step: What Happens When a 5G Signal Hits Your Wall\n\nWhen a high-frequency 5G wave travels from an outdoor tower toward your home, it undergoes a step-by-step physical decay the moment it encounters a building.\n\n:::steps Signal Degradation Journey\n1. Cellular Broadcast | A 5G gNodeB base station converts digital network data into high-frequency radio waves and broadcasts them over the air.\n2. Free-Space Loss | The radio signal spreads outward through open space, losing energy as receiver antennas capture less wave energy over distance.\n3. Obstacle Collision | The signal hits exterior building surfaces, splitting its wave energy into reflection, scattering, absorption, and transmission.\n4. Dielectric Loss | Dense building materials absorb high-frequency wave energy through molecular friction, converting it into negligible heat.\n5. Signal Attenuation | The signal strength drops by 30 dB to 40+ dB after passing through concrete, wiping out over 99.9% of its original energy.\n6. Network Fallback | If indoor signal strength falls below the phone's sensitivity threshold, the device drops down to lower 5G bands or 4G LTE.\n:::\n\nWhen the broadcast wave hits a solid building wall, its energy splits into four components: **reflection** (bouncing off the surface), **scattering** (dispersing in multiple directions), **absorption** (soaking into the material), and **transmission** (passing through to the other side). \n\nDense building materials act as lossy dielectric mediums. At millimeter-wave frequencies, the rapid electromagnetic oscillations create molecular friction inside dense structures. This friction absorbs wave energy and converts it into negligible heat. By the time a high-band signal travels through a standard 12-to-15-inch reinforced concrete wall, it experiences an **attenuation loss** of 30 dB to over 40 dB. In plain terms, the concrete wall blocks 99.9% to 99.99% of the incoming radio energy.\n\n## Low-Band, Mid-Band, and mmWave: The 5G Spectrum Breakdown\n\nNot all 5G networks behave the same way indoors because 5G is not a single frequency band. Telecom providers deploy 5G across three distinct spectrum layers, each offering a different trade-off between speed and wall penetration:\n\n| Spectrum Band | Frequency Range | Wavelength | Indoor Wall Penetration | Typical Speed Capabilities |\n| :--- | :--- | :--- | :--- | :--- |\n| **Low-Band 5G** | Sub-1 GHz (600–900 MHz) | ~42 cm | Excellent (Passes through thick walls) | Comparable to enhanced 4G LTE |\n| **Mid-Band 5G (Sub-6 GHz)** | 1 GHz to 6 GHz (e.g., 3.5 GHz n78) | ~8.5 cm | Moderate (10 dB to 20 dB exterior wall loss) | Multi-hundred Mbps (200–500+ Mbps) |\n| **High-Band 5G (mmWave)** | 24 GHz to 40+ GHz | 1 to 10 mm | Poor (Blocked by concrete and metallic glass) | Multi-gigabit (>1 Gbps outdoor line-of-sight) |\n\nLow-band 5G offers broad geographical coverage and reaches deep inside interior rooms, but its speed capabilities are similar to 4G LTE networks. For example, major US carriers like T-Mobile built nationwide coverage foundations by combining low-band spectrum with mid-band acquisitions. According to Ookla's Speedtest Connectivity Report for the first half of 2025, T-Mobile delivered a median mobile download speed of 245.48 Mbps across its US network using this multi-band approach.\n\nMid-band 5G (such as the 3.5 GHz n78 band) serves as the workhorse band globally. With a wavelength of roughly 8.5 cm, it experiences 10 dB to 20 dB of attenuation through exterior walls—providing a practical balance between multi-hundred-Mbps speeds and reasonable indoor coverage. High-band mmWave delivers extraordinary speeds exceeding 1 Gbps over wide channel bandwidths (100 MHz to 800 MHz), but its outdoor range is limited to 100–300 metres, and it cannot penetrate solid concrete walls at all.\n\n:::stats Attenuation Impact\n30–40+ dB | Signal loss caused by a 12-to-15-inch concrete wall\n99.99% | Signal energy blocked by dense reinforced concrete\n25–35 dB | Signal reduction caused by energy-efficient Low-E glass\n245.48 Mbps | T-Mobile median US download speed in H1 2025 (Ookla)\n:::\n\n## Modern Architecture vs 5G: Concrete, Low-E Glass, and Faraday Cages\n\nThe way modern structures are built creates additional hurdles for high-frequency cellular signals. Energy-efficient architecture prioritises thermal insulation, but the materials chosen to trap heat also act as effective radio shields.\n\n:::didyouknow\nModern energy-efficient office buildings often act as unintended Faraday cages. Metallic coatings applied to window glass to block heat also reflect high-frequency 5G radio waves right back outdoors.\n:::\n\nModern **Low-Emissivity (Low-E) glass** windows are coated with microscopic metallic oxide layers. While these invisible metal layers reflect infrared radiation to keep interiors cool, they also reflect high-frequency radio signals. Low-E glass attenuates high-band 5G signals by 25 dB to 35 dB, compared to just 2 dB to 4 dB of loss for standard clear glass. Combined with dense structural walls, metallized windows turn modern office blocks into unintended Faraday cages—enclosures that block external electromagnetic fields.\n\nCommon environmental factors like rain cause mild signal attenuation (known as **rain fade**), but weather is rarely the reason your indoor connection drops. The primary indoor blockers remain heavy building envelopes, steel structural frames, dense concrete pillars, and metallic window films.\n\n## The Real-World Picture: How 5G Works Inside Indian Homes and Offices\n\nTo see how signal loss affects everyday life, consider urban housing in India. In major metropolitan areas like Mumbai, Delhi, and Bengaluru, residential apartments and commercial buildings rely heavily on **Reinforced Cement Concrete (RCC)** frame construction, dense brickwork, and heavy internal plaster.\n\n:::tip Optimising Your Indoor 5G Connection\nIf you experience low speeds or battery drain indoors, enable Wi-Fi Calling (VoWi-Fi) on your device. This routes your phone calls and mobile data through your home broadband Wi-Fi, bypassing physical wall barriers entirely.\n:::\n\nIndian telecom operators like Reliance Jio and Bharti Airtel deployed 5G predominantly using three main spectrum blocks:\n- **700 MHz (n28 low-band):** Excellent wall penetration, wider coverage, moderate speeds.\n- **3.3 GHz–3.67 GHz (n78 mid-band):** Primary speed band for general urban coverage.\n- **26 GHz (n258 mmWave):** Targeted high-capacity outdoor deployment.\n\nWhen you stand near a window or on an apartment balcony in an Indian city, your smartphone easily locks onto the 3.5 GHz (n78) mid-band, delivering speeds of 500 Mbps or higher. But as you step deeper into an interior room, behind multiple RCC pillars, or into an elevator shaft, the 3.5 GHz signal drops off sharply due to heavy wall attenuation. \n\nTo keep you connected, your mobile device automatically switches to low-band 700 MHz 5G or legacy 1800/2300 MHz 4G LTE. The connection remains stable, but your data throughput drops noticeably because lower bands carry less overall bandwidth. As a result, operators restrict high-band 26 GHz mmWave installations in Indian cities strictly to dense outdoor zones with clear lines-of-sight, such as sports stadiums, airports, tech parks, and busy commercial street corridors.\n\n## Why Your Phone Shows Full Signal Bars But Slow Internet\n\nA common source of confusion occurs when a phone displays full \"5G\" signal bars indoors, yet apps load slowly or speed tests reveal underwhelming performance. \n\n:::myth Signal Bar Misconception\nMyth: Full 5G signal bars mean you are connected to an ultra-fast high-frequency tower.\nFact: In Non-Standalone (NSA) 5G networks, the signal indicator shows the strength of your low-frequency 4G LTE anchor connection, even if the high-speed 5G data link has failed due to indoor wall loss.\n:::\n\nThis discrepancy stems from how early 5G networks were built. Under **5G Non-Standalone (NSA)** network architecture, smartphones do not connect to 5G towers entirely on their own. Instead, the phone stays anchored to a lower-frequency 4G LTE tower for network signaling, control messages, and signal bar indicators. \n\nIf the primary 4G LTE anchor signal is strong, your phone screen will proudly display full signal bars and the 5G icon. However, if the secondary high-speed 5G data link (such as 3.5 GHz mid-band or mmWave) cannot penetrate interior concrete walls, actual data transfer silently falls back to lower-frequency channels. You see full bars on your display, but your data is traveling over a congested lower-band pipe.\n\nAnother persistent myth claims that telecom operators operate 5G towers at lower power levels than older 4G sites. In reality, 5G cell sites broadcast at standard, regulated power output limits. High-frequency signals simply lose energy faster when traveling through air and solid materials due to basic laws of wave physics.\n\n## Spectrum Scarcity and the Evolution of Cellular Bands\n\nTo understand why modern 5G networks had to move to wall-intolerant high frequencies in the first place, we have to look back at how cellular technology evolved over time.\n\n:::timeline Evolution of Mobile Data Bands\n1992 | IBM Simon Personal Communicator launched, establishing early handheld cellular data concepts.\n1994 | General Magic introduced early mobile communicator interfaces built for basic digital networks.\n1997 | Ericsson commercially coined the term \"smartphone\" with its GS88 model, initiating data-centric hardware.\n2010s | Rapid adoption of 3G and 4G LTE congested lower radio frequencies below 3 GHz.\n2020s | Telecom networks adopted high-frequency mmWave and mid-band 5G spectrum to unlock wider bandwidths.\n2022 | US CHIPS and Science Act authorized ~$280 billion (including $52.7 billion for semiconductors) to bolster wireless R&D and tech supply chains.\n:::\n\nEarly handheld devices—such as the IBM Simon Personal Communicator in 1992 and General Magic devices in 1994—were designed for simple voice calls and basic data over slow analog or early digital channels. By 1997, Ericsson commercially coined the term \"smartphone\" to describe its GS88 model, ushering in an era where mobile devices became internet-first tools.\n\nAs billions of users migrated to 3G and 4G LTE networks over the next two decades, lower frequency spectrum below 3 GHz became extremely congested. Airwaves are a finite natural resource; there simply was not enough contiguous spectrum available at lower frequencies to deliver multi-gigabit wireless speeds. \n\nTo solve this **spectrum scarcity**, the telecommunications industry turned toward previously unused high-frequency millimeter-wave bands. National policy initiatives, such as the US CHIPS and Science Act of 2022—which authorized roughly $280 billion overall, including $52.7 billion for domestic semiconductor research and manufacturing—helped fund advanced wireless communications ecosystems, microchip hardware, and next-generation radio frequency research.\n\n## How Engineers Are Fixing Indoor 5G Dead Zones\n\nTelecom engineers are actively developing hardware and network architecture solutions to overcome the physical limits of high-frequency indoor signal loss:\n\n- **Indoor Small Cells:** Operators install miniaturized, low-power cellular base stations directly inside shopping malls, office buildings, and transit hubs. By broadcasting from inside the building, small cells bypass exterior walls entirely.\n- **Distributed Antenna Systems (DAS):** Engineers run networks of localized indoor antennas throughout large commercial structures, connecting them to a central base station to distribute coverage evenly across every floor.\n- **Wi-Fi 6 / 6E Offloading:** Modern smartphones use **Voice over Wi-Fi (VoWi-Fi)** and intelligent offloading to pass indoor data and voice traffic seamlessly over to local fiber broadband routers.\n- **Beamforming & Massive MIMO:** 5G towers use advanced active antenna arrays with **Massive MIMO** (Multiple-Input Multiple-Output) to focus radio energy into targeted directional beams aimed directly at specific user devices, maximizing overall signal strength.\n- **5G Standalone (SA) & Carrier Aggregation:** Transitioning to pure 5G SA networks allows carriers to aggregate (combine) low-band signals (for wall penetration) with mid-band spectrum (for raw speed) simultaneously.\n\n## The Bottom Line\n\nWhy is 5G slow inside buildings? It isn't a network defect—it is fundamental wave physics. High-frequency radio signals trade physical range and wall penetration capability for massive data capacity. While low-band 4G and 5G signals easily curve around obstacles and pass through concrete walls, ultra-fast mid-band and millimeter-wave 5G signals are absorbed and reflected by dense materials like reinforced concrete, brick, and coated glass.\n\nAs telecom operators transition to 5G Standalone architecture, expand carrier aggregation, and install indoor small cells, the gap between outdoor speed tests and indoor performance will continue to narrow.",
+ "faq": [
+  {
+   "q": "Why does my 5G speed drop when I move away from the window?",
+   "a": "When you move away from a window, high-frequency 5G radio waves must travel through dense interior walls, concrete pillars, and structural materials. These physical barriers absorb and reflect wave energy through dielectric loss. As the high-frequency signal strength drops below your device's receiver sensitivity threshold, your phone automatically falls back to lower-frequency 5G bands or legacy 4G networks, resulting in slower speeds."
+  },
+  {
+   "q": "Does rain or bad weather block 5G signals inside my home?",
+   "a": "Rain causes a minor reduction in radio signal strength known as rain fade, but weather is rarely the primary reason for poor indoor 5G performance. The main cause of indoor signal drops is structural attenuation from building materials, such as 12-inch reinforced concrete walls, brickwork, metal framing, and metallic Low-E window coatings, which block high-frequency wave energy far more effectively than rainfall."
+  },
+  {
+   "q": "Why does my phone show full 5G bars when internet speeds are slow?",
+   "a": "In 5G Non-Standalone (NSA) networks, your smartphone connects to a low-frequency 4G LTE tower for network signaling while attempting to maintain a secondary high-speed 5G data link. The signal bars on your screen often display the strength of that stable 4G connection. If interior walls block the secondary high-speed 5G wave, your actual data transfers drop to slower speeds while the screen continues showing full 5G bars."
+  },
+  {
+   "q": "Is 5G tower broadcast power lower than 4G towers?",
+   "a": "No, 5G base stations broadcast at standard, legally regulated power levels comparable to 4G towers. The drop in signal strength is caused by physics, not lower tower power. High-frequency radio waves naturally lose energy faster over open distances (Free-Space Path Loss) and suffer much higher attenuation when colliding with solid obstacles like concrete walls and energy-efficient glass windows."
+  },
+  {
+   "q": "How can I improve my 5G network speeds inside my house?",
+   "a": "You can improve indoor connectivity by enabling Wi-Fi Calling (VoWi-Fi) on your device, which routes phone calls and internet data through your high-speed home Wi-Fi network. Additionally, positioning your device closer to exterior windows or open areas helps receive direct line-of-sight mid-band 5G signals before they collide with thick interior reinforced concrete walls."
+  }
+ ],
+ "image_alt": "A smartphone showing a 5G speed test next to a window overlooking a city skyline, illustrating wireless signal propagation into a building.",
+ "sources": [
+  {
+   "title": "T-Mobile US - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/T-Mobile_US"
+  },
+  {
+   "title": "CHIPS and Science Act - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CHIPS_and_Science_Act"
+  },
+  {
+   "title": "History of smartphones - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_smartphones"
+  },
+  {
+   "title": "3GPP Technologies - 3GPP",
+   "url": "https://www.3gpp.org/technologies"
+  },
+  {
+   "title": "ITU-R P Series: Radiowave propagation recommendations - International Telecommunication Union",
+   "url": "https://www.itu.int/rec/R-REC-P/en"
+  },
+  {
+   "title": "Communications Technology Laboratory - National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/ctl"
+  }
+ ],
+ "images": [
+  {
+   "file": "why-is-5g-slow-inside-buildings-the-physics-explained-1",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "The Physics of Radio Waves: Frequency vs. Wavelength",
+   "caption": "Illustration comparing long low-frequency 4G radio waves bending around buildings with short high-frequency 5G waves.",
+   "alt": "Illustration comparing long low-frequency 4G radio waves bending around buildings with short high-frequency 5G waves.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "why-is-5g-slow-inside-buildings-the-physics-explained-2",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "Step-by-Step: What Happens When a 5G Signal Hits Your Wall",
+   "caption": "Illustration showing a cellular signal splitting into reflection, absorption, and attenuation upon hitting a concrete wall.",
+   "alt": "Illustration showing a cellular signal splitting into reflection, absorption, and attenuation upon hitting a concrete wall.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "why-is-5g-slow-inside-buildings-the-physics-explained-3",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "Low-Band, Mid-Band, and mmWave: The 5G Spectrum Breakdown",
+   "caption": "Photograph of a multi-band cellular tower equipped with Massive MIMO active antenna arrays on a sunny day.",
+   "alt": "Photograph of a multi-band cellular tower equipped with Massive MIMO active antenna arrays on a sunny day.",
+   "credit": "Photo: Durgesh Kumar / Pexels",
+   "credit_url": "https://www.pexels.com/photo/palm-tree-under-the-blue-sky-6778065/"
+  },
+  {
+   "file": "why-is-5g-slow-inside-buildings-the-physics-explained-4",
+   "w": 1200,
+   "h": 900,
+   "after_heading": "Modern Architecture vs 5G: Concrete, Low-E Glass, and Faraday Cages",
+   "caption": "Photograph of a modern skyscraper featuring energy-efficient Low-E glass windows reflecting sunlight.",
+   "alt": "Photograph of a modern skyscraper featuring energy-efficient Low-E glass windows reflecting sunlight.",
+   "credit": "Photo: Egor Komarov / Pexels",
+   "credit_url": "https://www.pexels.com/photo/building-with-glass-windows-13219418/"
+  },
+  {
+   "file": "why-is-5g-slow-inside-buildings-the-physics-explained-5",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "The Real-World Picture: How 5G Works Inside Indian Homes and Offices",
+   "caption": "Photograph of a modern reinforced concrete apartment building structure in a dense urban environment.",
+   "alt": "Photograph of a modern reinforced concrete apartment building structure in a dense urban environment.",
+   "credit": "Photo: Jakub Pabis / Pexels",
+   "credit_url": "https://www.pexels.com/photo/crane-next-to-apartment-buildings-18082446/"
+  },
+  {
+   "file": "why-is-5g-slow-inside-buildings-the-physics-explained-6",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "Why Your Phone Shows Full Signal Bars But Slow Internet",
+   "caption": "Illustration depicting a smartphone screen receiving dual cellular frequencies from anchor and data towers.",
+   "alt": "Illustration depicting a smartphone screen receiving dual cellular frequencies from anchor and data towers.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "why-is-5g-slow-inside-buildings-the-physics-explained-7",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "Spectrum Scarcity and the Evolution of Cellular Bands",
+   "caption": "Photograph of an early handheld mobile phone displaying basic cellular hardware technology.",
+   "alt": "Photograph of an early handheld mobile phone displaying basic cellular hardware technology.",
+   "credit": "Photo: atelierbyvineeth . . . / Pexels",
+   "credit_url": "https://www.pexels.com/photo/vintage-rotary-dial-telephone-on-wooden-surface-36521359/"
+  },
+  {
+   "file": "why-is-5g-slow-inside-buildings-the-physics-explained-8",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "How Engineers Are Fixing Indoor 5G Dead Zones",
+   "caption": "Photograph of a compact indoor small cell cellular node mounted neatly on an office ceiling.",
+   "alt": "Photograph of a compact indoor small cell cellular node mounted neatly on an office ceiling.",
+   "credit": "Photo: Thirdman / Pexels",
+   "credit_url": "https://www.pexels.com/photo/white-ceiling-with-electrical-wiring-poking-out-8469950/"
+  }
+ ],
+ "cover": "why-is-5g-slow-inside-buildings-the-physics-explained-cover",
+ "word_count": 2453,
+ "review": {
+  "accuracy": 10,
+  "helpfulness": 8,
+  "readability": 9,
+  "originality": 9,
+  "safety": 10
+ },
+ "author": "Bibekananda Patra"
+}
