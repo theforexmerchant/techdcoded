@@ -1,0 +1,156 @@
+{
+ "slug": "how-does-a-smartwatch-heart-rate-sensor-actually-work",
+ "date": "2026-12-20",
+ "time": "12:40",
+ "updated": "2026-12-20",
+ "title": "How Does a Smartwatch Heart Rate Sensor Actually Work?",
+ "meta_description": "Curious about the green flashing LEDs on your wrist? Learn how a smartwatch heart rate sensor uses PPG optical technology to measure your pulse in real time.",
+ "category": "Consumer Tech",
+ "idea": "What is the tech behind smartwatches?",
+ "source": "idea-bank",
+ "primary_keyword": "smartwatch heart rate sensor",
+ "secondary_keywords": [
+  "photoplethysmography PPG",
+  "how smartwatches measure pulse",
+  "optical heart rate sensor",
+  "smartwatch green light",
+  "wearable pulse monitoring"
+ ],
+ "tldr": "A smartwatch heart rate sensor works through an optical process called photoplethysmography (PPG), flashing green LEDs into your skin hundreds of times per second. Because blood absorbs green light, each heartbeat causes an arterial volume surge that reduces the light bouncing back. Photodiodes capture these micro-variations, transforming raw optical pulses into an accurate beats-per-minute reading.",
+ "key_takeaways": [
+  "Smartwatches rely on photoplethysmography (PPG), an optical technique tracking microvascular blood volume shifts.",
+  "Human blood naturally absorbs green light and reflects red light, making 520 nm to 560 nm green LEDs ideal for tracking pulses.",
+  "Photodiodes separate dynamic arterial pulses (AC signals) from static tissue and bone reflections (DC signals).",
+  "Advanced devices switch between green light for workouts and deeper-penetrating infrared light for resting periods.",
+  "Motion artifacts, skin pigmentation, ambient light leaks, and vascular constriction present real-world calibration challenges."
+ ],
+ "body_md": "Take off your smartwatch after an evening jog, and you will almost certainly catch it flashing bright green lights against your palm. Whether you wear an Apple Watch, a fitness band from an Indian brand like boAt or Noise, or a sleek hybrid watch from Titan Smart, that rhythmic optical pulse is quietly doing something extraordinary. Without puncturing your skin or wrapping a noisy, inflatable cuff around your arm, it is counting every single beat of your heart.\n\nHow does a tiny cluster of glass, plastic, and silicon sitting on your wrist capture the mechanics of an organ pumping deep inside your chest? The secret lies in optical physics, microvascular biology, and a technology known as photoplethysmography.\n\n## The Magic Word: What is Photoplethysmography (PPG)?\n\nAt the core of every modern **smartwatch heart rate sensor** sits an optical module running a technique called photoplethysmography, widely abbreviated as PPG. While the word sounds like an intimidating mouthful of medical jargon, its Greek roots explain the exact engineering concept behind it.\n\n:::keyterm Photoplethysmography (PPG)\nAn optical, non-invasive measurement technique that detects volumetric changes in blood within the microvascular bed of human tissue using transmitted or reflected light.\n* *Photo* means light.\n* *Plethysmo* means increase, fullness, or volume.\n* *Graphy* means writing or recording.\n:::\n\nPut simply, photoplethysmography is \"recording volume changes using light.\" The human wrist contains a sprawling network of tiny blood vessels called the microvascular bed, nestled within subcutaneous tissue beneath the outer skin layers (the epidermis and dermis). \n\nBy placing miniature Light Emitting Diodes (LEDs) and light detectors right against the surface of your skin, a wearable device creates a closed optical circuit. As your cardiovascular system pumps blood, the volume of these microvascular vessels expands and contracts. PPG hardware measures these micro-expansions continuously or periodically throughout the day, streaming biometric waveforms straight into the onboard processor without demanding any active effort from the wearer.\n\n## Why Green Light? The Physics of Skin and Blood\n\nWhy do smartwatches flash vivid green light instead of white, blue, or yellow? The answer comes down to basic optical absorption and the colour of human blood.\n\nBlood appears red to the human eye because it reflects red wavelengths of light while absorbing other colours across the visible spectrum. Green light, which sits directly opposite red on the optical colour wheel, is heavily absorbed by hemoglobin—the oxygen-carrying protein packed inside your red blood cells.\n\n:::didyouknow\nHuman blood is red precisely because it rejects red light and hungrily absorbs green light. Smartwatches use green LEDs because hemoglobin provides the highest optical contrast against that exact wavelength.\n:::\n\nWhen your heart beats, it initiates a mechanical phase called **systole** (contraction). During systole, the heart pushes a pulse pressure wave through your arterial tree, momentarily expanding the blood volume circulating through your wrist. A fraction of a second later, the heart enters **diastole** (relaxation), causing blood pressure to drop and the local arterial volume in your wrist to recede.\n\nBecause more blood is present during systole, more green light is absorbed, meaning less light reflects back up to the surface. During diastole, blood volume drops, less green light is absorbed, and significantly more light bounces back. By tracking these subtle, rhythmic fluctuations in reflected brightness, the sensor effectively maps out your pulse.\n\n:::stats Smartwatch Optical Specs\n520 nm to 560 nm | Wavelength of green LEDs used to maximize hemoglobin absorption\n100 Hz to 250 Hz | Typical LED flashing frequency to capture pulse waves without aliasing\n850 nm to 940 nm | Infrared wavelength used for resting biometrics and deep tissue penetration\n:::\n\nGreen LEDs inside wearable sensors operate within a strict optical band between approximately **520 nm and 560 nm**. This narrow window is chosen deliberately: it maximizes optical absorption contrast for both oxygenated and deoxygenated hemoglobin while avoiding interference from the water molecules that naturally populate deep dermal tissue.\n\n## Step-by-Step: Inside the PPG Measurement Cycle\n\nConverting flickering light reflections into a clean \"72 BPM\" read-out on your screen involves a multi-stage engineering pipeline operating in fractions of a millisecond.\n\n:::steps How an Optical Sensor Reads Your Heartbeat\n1. Tissue Illumination | High-speed green LEDs pulse into the epidermis, dermis, and subcutaneous capillary networks.\n2. Volumetric Absorption | Arterial blood vessels expand during systole (absorbing more light) and shrink during diastole (absorbing less).\n3. Modulated Optical Capture | Adjacent photodiodes detect escaping light, translating changing optical intensities into analog electrical current.\n4. Signal Filtering | An Analog Front-End splits the signal into a static DC baseline and a pulsing AC heart waveform.\n5. Digital Pulse Calculation | Microcontrollers run peak-detection algorithms and Fourier analysis to deliver real-time beats per minute.\n:::\n\n### 1. Tissue Illumination\nMicroscopic surface-mount LEDs fire light directly into your skin. Rather than staying permanently lit, these LEDs pulse hundreds of times every second—typically between **100 Hz and 250 Hz**. Flashing at high frequencies prevents the sensor from overheating, conserves valuable battery reserves, and ensures the sampling rate is fast enough to map fast cardiac peaks without digital distortion (aliasing).\n\n### 2. Optical Absorption and Reflection\nThe emitted photons travel through your epidermis and dermis, scattering through skin cells, collagen, and interstitial fluid until they strike circulating red blood cells inside the capillaries and arterioles. Depending on whether your local blood vessels are swollen with a systolic pulse wave or relaxed during diastole, a dynamic proportion of those photons is absorbed.\n\n### 3. Modulated Light Detection\nThe photons that escape absorption bounce back toward the watch chassis. Here, sensitive semiconductor components called **photodiodes** (photodetectors) wait to capture them. When light strikes a photodiode, it produces a tiny analog electrical current directly proportional to the brightness of the returning light.\n\n### 4. Splitting the Signal: AC vs. DC\nThe raw electrical signal generated by the photodiode contains two distinct layers:\n* **The DC Component (Direct Current):** This represents a constant, unmoving baseline. It is caused by light scattering off static biological structures—such as skin pigmentation, bone, muscle tissue, venous blood, and resting arterial fluid.\n* **The AC Component (Alternating Current):** This is the active, pulsing waveform caused strictly by the rhythmic surges of arterial blood driven by your heart contractions.\n\nThe AC signal is tiny compared to the DC baseline, often making up only 1% to 2% of the total light collected. \n\n### 5. Signal Conditioning and Calculation\nTo extract the heartbeat from this raw data, the signal enters an **Analog Front-End (AFE)**. The AFE uses analog bandpass filters to strip out electrical hum and slow baseline drifts, boosting the AC signal before feeding it into an Analog-to-Digital Converter (ADC). \n\nOnce digitized, the smartwatch’s microcontroller applies peak-detection algorithms or Fourier analysis. The software calculates the precise time between consecutive pulse peaks (the peak-to-peak interval) and calculates your current beats per minute (BPM).\n\n## Green LEDs vs. Infrared: Why Watches Use Multiple Lights\n\nIf you flip over high-end wearables, you will often spot clear LEDs alongside the green ones. Advanced devices combine green LEDs with invisible **infrared (IR)** emitters.\n\n:::compare Green LEDs vs Infrared LEDs\nWavelength | 520 nm to 560 nm | 850 nm to 940 nm\nTissue Penetration | Shallow (epidermis, upper dermis) | Deeper (deep dermis, subcutaneous bed)\nBest Use Case | Workouts, active motion, sports | Sleep tracking, resting heart rate, battery saving\nMotion Artifact Sensitivity | Lower (high absorption contrast) | Higher (more prone to tissue displacement noise)\n:::\n\nInfrared light operates at longer wavelengths, roughly **850 nm to 940 nm**. Because longer wavelengths scatter less, infrared light penetrates significantly deeper into human tissue than green light. \n\nHowever, deeper penetration is a double-edged sword: during intense exercise, shifting muscles and tendons easily disturb deep optical paths. As a result, smartwatches turn on green light during workouts because its high surface contrast makes it far more resistant to motion artifacts. \n\nConversely, when you are stationary or asleep, the watch can switch over to infrared. Infrared sensing draws less current, preserving battery life while monitoring your resting pulse without lighting up a dark bedroom with green flashes.\n\nMany modern optical clusters also pair infrared light with red LEDs (approximately **660 nm**) to measure blood oxygen saturation (**SpO2**). Pulse oximetry relies on the differential absorption between oxygen-rich and oxygen-poor blood: deoxygenated hemoglobin absorbs significantly more red light, while oxygenated hemoglobin absorbs more infrared light. Comparing the reflection ratios between these two wavelengths allows algorithms to estimate peripheral blood oxygen levels.\n\n| Sensor Component | Operating Wavelength | Primary Biometric Role |\n| :--- | :--- | :--- |\n| **Green LED** | 520 nm – 560 nm | Active heart rate tracking, workout pulse |\n| **Red LED** | ~660 nm | Blood oxygen saturation (SpO2) estimation |\n| **Infrared (IR) LED** | 850 nm – 940 nm | Resting heart rate, sleep monitoring, SpO2 |\n| **Photodiode Array** | Broad spectrum | Capturing reflected light; generating analog current |\n\n## From Leonardo da Vinci to Smart Rings: How Wearable Tech Evolved\n\nThe modern **smartwatch heart rate sensor** sits at the intersection of centuries of horology and biomedical experimentation. \n\n:::timeline Evolution of Wearable Tracking\n~1500 | Leonardo da Vinci conceptualizes a mechanical pedometer; a working unit survives from 1590.\n1904 | Alberto Santos-Dumont popularizes the modern wristwatch for aviators.\n1949 | Norman Holter invents the Holter monitor, establishing continuous ambulatory heart monitoring.\n1967 | Pierre Cardin introduces the \"robe electronique\" with geometric LED embroidery.\n2010 | Fitbit launches its standalone step counter, kicking off consumer activity tracking.\n2015 | Apple Watch launches, shipping 4.2 million units in fiscal Q2 and mainstreaming wrist PPG.\n:::\n\nTracking personal movement began purely mechanically. Around 1500, Leonardo da Vinci conceptualized a wearable pedometer to count paces; an actual functioning unit dating back to 1590 is preserved in Nuremberg's Germanic National Museum. During the 1500s, Peter Henlein developed portable watch pendants, leading to pocket watches in the 1600s and early ornamental wrist bracelets for women by the end of that century. In 1904, aviator Alberto Santos-Dumont popularized the practical men's wristwatch so he could check the time without taking his hands off aircraft flight controls.\n\nBiometric tracking moved beyond clinical walls in 1949, when biophysicist Norman Holter invented the **Holter monitor**—a bulky backpack-mounted device that proved cardiac electrical activity could be monitored continuously while a patient walked around. Over the following decades, miniaturization took over. By 1967, fashion designer Pierre Cardin merged microelectronics with garments in his \"robe electronique\" using LED patterns, and the 1970s brought calculator wristwatches into popular culture.\n\nThe modern quantified-self era accelerated in 2010 when Fitbit launched its standalone clip-on tracker. In 2013, the Pebble smartwatch raised over $10 million on Kickstarter, and early pioneers like McLear launched smart rings housing biometric tracking hardware. \n\nBetween late 2013 and 2014, modern consumer smartwatches gained ground with the Samsung Galaxy Gear, the round-screen Motorola Moto 360 running Android Wear, and Apple's initial product announcement. When the Apple Watch officially hit the market in April 2015, it logged 4.2 million sales in fiscal Q2 alone, growing to an estimated user base exceeding 115 million by late 2022. That same year, in June 2015, Mobvoi introduced the TicWatch in China, pairing custom health algorithms with its TicWear operating system. Optical heart rate monitoring had officially moved from clinical labs to the consumer wrist.\n\n## Real-World Wearables: From Apple Watch to Indian Wearables\n\nToday, reflective PPG sensors can be found across every tier of personal tech, from high-end multi-sensor smartwatches to minimalist smart rings.\n\n```\n+-------------------------------------------------------------+\n|                     SMARTWATCH CHASSIS                      |\n|                                                             |\n|   +-------------+       +---------------+                   |\n|   |  Green LED  |       | Photodetector |                   |\n|   |  (Emitter)  |       |  (Photodiode) |                   |\n|   +------+------+       +-------+-------+                   |\n|          |                      ^                           |\n|          | Emits light          | Captures reflection       |\n|          v                      |                           |\n|   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   |  <-- Skin Surface\n|   |  Epidermis / Dermis                                 |   |\n|   |     \\    \\    \\            /    /    /              |   |\n|   |      \\    \\    \\          /    /    /               |   |\n|   |   +---------------------------------------------+   |   |\n|   |   | Pulsing Capillary Bed (Microvascular Bed)   |   |   |  <-- Blood Volume\n|   |   | [ Systole = High Volume | Diastole = Low ]  |   |   |      Modulates\n|   |   +---------------------------------------------+   |   |      Absorption\n+-------------------------------------------------------------+\n```\n\nGlobal premium ecosystems deploy customized optical engines. The Apple Watch pairs custom green LEDs and photodiodes with infrared emitters set into a rear crystal of ceramic and sapphire. Meanwhile, devices powered by Google's Wear OS—such as modern Mobvoi TicWatch models—layer sophisticated proprietary health engines over standard platform architectures to process heart rate and pulse-wave data.\n\nIn India's fast-growing wearable market, brands like boAt, Noise, and Fire-Boltt have brought optical heart rate monitoring to tens of millions of users. These budget-friendly smartwatches rely on integrated reflective PPG chipsets sourced from global sensor specialists such as PixArt or Goodix. These compact modules combine the emitter LEDs, photodiode, and Analog Front-End on a single miniature silicon footprint.\n\nTraditional Indian watchmaker Titan made a major move into modern connected devices with its Titan Smart lineup. These hybrid and full-touch watches integrate wrist-based PPG clusters that feed continuous pulse and SpO2 readings directly into companion apps. \n\nAt the cutting edge of miniaturization is Bengaluru-based health-tech startup Ultrahuman. Its Ultrahuman Ring AIR packs PPG architecture into an ultra-lightweight finger ring. By tracking pulse waves and Heart Rate Variability (HRV) directly through the digital arteries of the finger—where capillary networks sit closer to the surface than on the wrist—it gathers continuous biometrics without needing a display screen.\n\n## What Can Go Wrong? The Technical Bottlenecks of PPG\n\nWhile the optical science behind PPG is reliable, real-world conditions introduce noise that can challenge the sensors. Because smartwatches rely on tiny changes in reflected light, anything that distorts optical transmission can degrade accuracy.\n\n:::warning Getting an Accurate Reading\n* **Loose fit:** Allows ambient sunlight to spill across the photodiode, drowning out microvascular reflections.\n* **Overly tight fit:** Physically compresses local capillaries, reducing the pulsatile blood volume the sensor needs to measure.\n* **Cold exposure:** Triggers vasoconstriction, reducing blood flow to your extremities and weakening the optical signal.\n:::\n\n### 1. Motion Artifacts\nThe most significant challenge for any **smartwatch heart rate sensor** is physical movement. During running, weightlifting, or tennis, rapid arm swings cause the watch to shift slightly against the skin. \n\nThis tiny displacement creates artificial fluctuations in reflected light known as **motion artifacts**. To solve this, smartwatches house multi-axis inertial measurement units (accelerometers and gyroscopes). Software algorithms, such as recursive **Kalman filters**, compare the optical pulse against movement data, filtering out rhythmic arm swings from genuine heartbeats.\n\n### 2. Vasoconstriction and Perfusion Index\nWhen you are cold or stressed, your body conserves core warmth by narrowing peripheral blood vessels—a biological response called **vasoconstriction**. This lowers the **perfusion index** (the ratio of pulsatile blood to non-pulsatile blood in your extremities). With less blood reaching surface capillaries, the AC signal flattens, making it difficult for the photodiode to isolate cardiac peaks.\n\n:::myth Optical Sensors and Skin Tones\nMyth: Smartwatch heart rate sensors cannot read dark skin tones.\nFact: While higher melanin concentrations absorb more green light, modern sensors automatically increase LED power and integration times to preserve signal accuracy.\n:::\n\n### 3. Melanin and Skin Pigmentation\nMelanin, the natural pigment found in the epidermis, absorbs light across the visible spectrum, including the green wavelengths used by smartwatches. On darker skin tones (higher values on the dermatological Fitzpatrick scale), melanin absorbs a larger share of the incoming green light. \n\nTo prevent signal degradation, modern Analog Front-Ends use dynamic optical drive controls: if the photodiode registers an attenuated return signal, the watch automatically raises the driving electrical current to the green LEDs or widens the sensor's optical integration window.\n\n### 4. Tattoos and Dermal Ink\nUnlike natural melanin located in the epidermis, tattoo ink is deposited much deeper into the dermis. The dense, concentrated pigments used in dark tattoos reflect or scatter green and infrared light unpredictably. If a smartwatch sensor sits directly over solid tattoo ink, the photodiode may fail to capture enough reflected light to extract an AC waveform.\n\n## The Bottom Line\n\nThe green glow beneath your smartwatch is a clever blend of biological optics and signal processing. By shining narrow-band green light into microvascular tissue, the **smartwatch heart rate sensor** uses the natural properties of your blood to turn each pulse into a readable optical signal. \n\nFrom filtering out motion noise with complex mathematical algorithms to switching over to infrared light when you drift off to sleep, modern wearables pack laboratory-grade optics into a tiny footprint. The next time you glance down to check your pulse, you are seeing photoplethysmography at work—translating the flow of light into the rhythm of your heart.",
+ "faq": [
+  {
+   "q": "Why do smartwatch heart rate sensors use green light instead of red?",
+   "a": "Human blood is red because it reflects red light and absorbs green light. Oxygenated and deoxygenated hemoglobin absorb green light at wavelengths between 520 nm and 560 nm exceptionally well. When your heart pumps blood, arterial volume surges, creating a sharp change in green light absorption. Red LEDs lack this high optical contrast for routine pulse tracking."
+  },
+  {
+   "q": "Can a smartwatch heart rate sensor work through tattoos?",
+   "a": "Tattoos often interfere with optical sensors because tattoo pigments are deposited deep within the dermis. Dense black, blue, or dark ink absorbs and scatters incoming green and infrared light from the LEDs. This prevents the photodiode from receiving a clean reflected optical signal, frequently causing dropouts or inaccurate readings when worn directly over inked skin."
+  },
+  {
+   "q": "How does a smartwatch distinguish between movement and my pulse?",
+   "a": "Smartwatches use multi-axis inertial measurement units, such as accelerometers and gyroscopes, alongside the optical sensor. When you jog or swing your arms, motion creates optical noise called motion artifacts. Onboard microcontrollers use mathematical filtering, like Kalman filters, to subtract physical movement frequencies from the optical data, isolating your genuine heartbeat."
+  },
+  {
+   "q": "Does a smartwatch flash green lights all night while I sleep?",
+   "a": "Most advanced smartwatches switch off green LEDs during quiet rest and sleep, switching instead to infrared light operating around 850 nm to 940 nm. Infrared penetrates deeper into tissue, consumes less battery power, and avoids illuminating a dark room with bright green light while still reliably monitoring resting heart rate."
+  },
+  {
+   "q": "Why does my smartwatch struggle to read my heart rate when it is cold outside?",
+   "a": "Cold temperatures trigger vasoconstriction, a physiological response where peripheral blood vessels narrow to conserve core body heat. This reduces blood volume flow through the microvascular bed in your wrist, lowering the perfusion index. With less pulsing blood near the skin surface, the optical sensor captures a weaker signal, making pulse calculation harder."
+  }
+ ],
+ "image_alt": "Underside of a modern smartwatch showing active glowing green optical heart rate sensor LEDs against a dark surface.",
+ "sources": [
+  {
+   "title": "Wearable technology - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wearable_technology"
+  },
+  {
+   "title": "Apple Watch - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apple_Watch"
+  },
+  {
+   "title": "Mobvoi - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mobvoi"
+  },
+  {
+   "title": "Monitor your heart rate with Apple Watch - Apple Support",
+   "url": "https://support.apple.com/en-us/108398"
+  },
+  {
+   "title": "Heart Rate Monitoring Technology - Garmin",
+   "url": "https://www.garmin.com/en-US/garmin-technology/health-science/heart-rate-monitoring/"
+  },
+  {
+   "title": "A Review on Photoplethysmography: Approaches, Challenges, and Recent Advances - PubMed Central (NIH)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6426305/"
+  }
+ ],
+ "images": [
+  {
+   "file": "how-does-a-smartwatch-heart-rate-sensor-actually-work-1",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "The Magic Word: What is Photoplethysmography (PPG)?",
+   "caption": "A technical schematic illustrating how light penetrates through skin tissue layers to hit microvascular capillary beds.",
+   "alt": "A technical schematic illustrating how light penetrates through skin tissue layers to hit microvascular capillary beds.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "how-does-a-smartwatch-heart-rate-sensor-actually-work-2",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "Why Green Light? The Physics of Skin and Blood",
+   "caption": "A scientific breakdown showing green light wavelengths at 530 nm being absorbed by oxygenated red blood cells.",
+   "alt": "A scientific breakdown showing green light wavelengths at 530 nm being absorbed by oxygenated red blood cells.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "how-does-a-smartwatch-heart-rate-sensor-actually-work-3",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "Step-by-Step: Inside the PPG Measurement Cycle",
+   "caption": "An electronics engineer inspecting miniature surface-mount photodiodes and LED arrays on a circuit board.",
+   "alt": "An electronics engineer inspecting miniature surface-mount photodiodes and LED arrays on a circuit board.",
+   "credit": "Photo: kaboompics / Pexels",
+   "credit_url": "https://www.pexels.com/photo/close-up-of-man-fixing-a-small-electronic-plate-under-a-magnifier-7285981/"
+  },
+  {
+   "file": "how-does-a-smartwatch-heart-rate-sensor-actually-work-4",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "Green LEDs vs. Infrared: Why Watches Use Multiple Lights",
+   "caption": "The ceramic rear plate of a modern wearable displaying its alternating ring of green and infrared emitters.",
+   "alt": "The ceramic rear plate of a modern wearable displaying its alternating ring of green and infrared emitters.",
+   "credit": "Photo: Tuğçe Açıkyürek / Pexels",
+   "credit_url": "https://www.pexels.com/photo/close-up-photo-of-a-smartwach-15228781/"
+  },
+  {
+   "file": "how-does-a-smartwatch-heart-rate-sensor-actually-work-5",
+   "w": 1200,
+   "h": 829,
+   "after_heading": "From Leonardo da Vinci to Smart Rings: How Wearable Tech Evolved",
+   "caption": "A rare antique brass mechanical pedometer exhibited inside a historic museum showcase.",
+   "alt": "A rare antique brass mechanical pedometer exhibited inside a historic museum showcase.",
+   "credit": "Photo: Nicholas Derio Palacios / Pexels",
+   "credit_url": "https://www.pexels.com/photo/locomotive-control-panel-13528015/"
+  },
+  {
+   "file": "how-does-a-smartwatch-heart-rate-sensor-actually-work-6",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "Real-World Wearables: From Apple Watch to Indian Wearables",
+   "caption": "A user wearing a sleek titanium smart ring that reads biometrics directly from finger capillaries.",
+   "alt": "A user wearing a sleek titanium smart ring that reads biometrics directly from finger capillaries.",
+   "credit": "Photo: cottonbro studio / Pexels",
+   "credit_url": "https://www.pexels.com/photo/a-person-checking-his-pulse-7580293/"
+  },
+  {
+   "file": "how-does-a-smartwatch-heart-rate-sensor-actually-work-7",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "What Can Go Wrong? The Technical Bottlenecks of PPG",
+   "caption": "A technical illustration showing motion artifact interference vectors created by arm swing during high-speed running.",
+   "alt": "A technical illustration showing motion artifact interference vectors created by arm swing during high-speed running.",
+   "credit": "AI illustration: TechDcoded"
+  }
+ ],
+ "cover": "how-does-a-smartwatch-heart-rate-sensor-actually-work-cover",
+ "word_count": 2665,
+ "review": {
+  "accuracy": 8,
+  "helpfulness": 7,
+  "readability": 7,
+  "originality": 8,
+  "safety": 10
+ },
+ "author": "Bibekananda Patra"
+}
