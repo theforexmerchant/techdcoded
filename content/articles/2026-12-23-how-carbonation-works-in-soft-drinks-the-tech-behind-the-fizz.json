@@ -1,0 +1,141 @@
+{
+ "slug": "how-carbonation-works-in-soft-drinks-the-tech-behind-the-fizz",
+ "date": "2026-12-23",
+ "time": "01:39",
+ "updated": "2026-12-23",
+ "title": "How Carbonation Works in Soft Drinks: The Tech Behind the Fizz",
+ "meta_description": "Discover how carbonation works soft drinks through gas dissolution science, chill-carbo tech, and precision counter-pressure bottling systems.",
+ "category": "Food Technology",
+ "idea": "Technology behind soft drink manufacturing",
+ "source": "idea-bank",
+ "primary_keyword": "how carbonation works soft drinks",
+ "secondary_keywords": [
+  "chill carbo technology",
+  "carbon dioxide dissolution liquid",
+  "how soft drinks are carbonated",
+  "codd neck bottle goli soda engineering",
+  "isobaric counter pressure filling",
+  "beverage carbonation process"
+ ],
+ "tldr": "Carbonation works by dissolving pressurized carbon dioxide gas into cold liquid, creating weak carbonic acid that provides a signature fizz and tart taste. Beverage factories use specialized chill-carbo systems to cool liquids down to near-freezing temperatures, inject high-purity carbon dioxide under pressure, and seal containers using counter-pressure filling lines to keep the gas trapped.",
+ "key_takeaways": [
+  "Carbon dioxide gas dissolves into liquids far more efficiently at cold temperatures and under high pressure.",
+  "Carbonic acid formed during dissolution triggers sensory nerve receptors on your tongue, creating the iconic carbonated bite.",
+  "Factories must strip dissolved air out of water before carbonating to avoid premature foaming and flavor degradation.",
+  "Counter-pressure filling equalizes bottle pressure before pouring liquid, preventing gas from violently escaping during packaging.",
+  "Traditional Indian Goli soda uses internal carbonation pressure to wedge a glass marble tightly against a rubber washer, sealing the bottle without a cap."
+ ],
+ "body_md": "When you open a bottle of chilled soft drink or pop open a aluminum can, you hear a sharp hiss followed by a rush of rising bubbles. That energetic fizz makes cold beverages refreshing, but getting gas to dissolve into a liquid—and keeping it trapped there for months—is a clever feat of physics, industrial refrigeration, and chemical engineering.\n\nUnderstanding **how carbonation works soft drinks** requires looking past the bubbles. Inside every bottle is a delicate balance of gas pressure, fluid dynamics, and controlled temperatures. Modern bottling plants rely on dedicated \"chill-carbo\" machinery to force carbon dioxide into liquids at high speeds without losing gas or creating overflowing foam.\n\n---\n\n## The Science of Carbonation: Pressure, Temperature, and Physics\n\nAt its core, carbonation is the chemical and physical process of dissolving carbon dioxide gas ($\\text{CO}_2$) into a liquid under controlled pressure and temperature. Under normal atmospheric conditions, gas molecules move around freely and do not naturally merge with liquid water in high amounts. To make them stay, engineers rely on physical laws governing gas solubility.\n\nThe primary rule behind this process is **Henry’s Law**. Formulated in physical chemistry, Henry’s Law states that at a constant temperature, the amount of gas dissolved in a liquid is directly proportional to the partial pressure of that gas above the liquid. Expressed simply, the equation is:\n\n$$\\text{Solubility} = k \\cdot P$$\n\nHere, $k$ represents Henry's constant for a specific gas and liquid, while $P$ is the partial pressure of the gas. If you double the pressure of carbon dioxide inside a sealed container, you force roughly twice as much gas to dissolve into the liquid matrix.\n\n```\n+-------------------------------------------------------------+\n|                     HENRY'S LAW IN ACTION                   |\n|                                                             |\n|   HIGH PRESSURE (Sealed Bottle)    LOW PRESSURE (Opened Bottle)|\n|   +-----------------------+        +-----------------------+|\n|   |  CO2 Gas  (High P)    |        |  CO2 Escapes (Low P)  ||\n|   |  v v v v v v v v v    |        |  ^ ^ ^ ^ ^ ^ ^ ^ ^    ||\n|   |=======================|        |=======================||\n|   |  * * * * * * * * * *  |        |  .   .   .   .   .    ||\n|   |  Dissolved CO2 Liquid |        |  Bubbles Form & Rise  ||\n|   +-----------------------+        +-----------------------+|\n+-------------------------------------------------------------+\n```\n\nTemperature plays an equally critical role. Gas solubility in liquids is inversely proportional to temperature. In warm water, molecules possess higher thermal kinetic energy, causing dissolved gas molecules to break free from the liquid and escape into the air. Cold liquids, by contrast, feature lower kinetic energy, allowing water molecules to trap carbon dioxide far more effectively. \n\nTo measure how much gas is dissolved, beverage engineers use a standard unit called **Volumes of $\\text{CO}_2$**. One \"volume\" means one liter of carbon dioxide gas dissolved into one liter of liquid at standard temperature and pressure ($\\text{STP}: 0^\\circ\\text{C}$ and $1\\text{ atmosphere}$). Different beverage styles require tailored carbonation levels to match their desired taste profile and mouthfeel.\n\n| Beverage Category | Carbonation Level (Volumes of $\\text{CO}_2$) | Technical Reason |\n| --- | --- | --- |\n| Standard Colas & Lemon-Lime | 3.5 to 4.0 volumes | Provides intense gas density, high carbonation, and a sharp sensory bite. |\n| Fruit-Flavored & Juice Soft Drinks | 2.5 to 3.0 volumes | Lower gas volume prevents excessive foaming caused by fruit pulp and natural juices. |\n| Sparkling Water | 2.5 to 4.0 volumes | Offers a broad range from mild, soft bubbles to heavy effervescence. |\n\n:::keyterm Henry’s Law\nA principle of physics stating that the amount of gas dissolved in a liquid is directly proportional to the pressure of that gas pushed against the liquid at a constant temperature.\n:::\n\n---\n\n## The Chemical Bite: Why Carbonated Drinks Tingle\n\nMany people assume the sharp sensation of a carbonated drink is purely mechanical—the feeling of tiny bubbles popping against the tongue. In reality, the signature \"bite\" of a soft drink is a chemical sensory reaction happening at the cellular level.\n\nWhen carbon dioxide dissolves in water, a small fraction of the gas (typically less than 0.2% to 1% depending on liquid conditions) chemically reacts with water molecules ($\\text{H}_2\\text{O}$) to form **carbonic acid** ($\\text{H}_2\\text{CO}_3$):\n\n$$\\text{CO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_2\\text{CO}_3$$\n\nThis weak acid lowers the liquid's pH level down to between 3 and 4, creating a mild tartness. When you take a sip, carbonic acid activates specific pain and temperature receptors called **TRPV1** located on your tongue and oral cavity. These signals travel to your brain via the **trigeminal nerve**. The brain interprets this mild chemical irritation as a pleasant, cooling tingle rather than discomfort.\n\n:::didyouknow\nThe fizz in your drink isn't just tactile. Carbonic acid activates pain and temperature receptors on your tongue via the trigeminal nerve, creating a distinct chemical bite that plain air bubbles cannot match.\n:::\n\nOnce a bottle is uncapped and the internal pressure drops to atmospheric level, the dissolved gas begins returning to its gaseous state. However, gas cannot easily form bubbles inside a perfectly smooth, pure liquid. Bubbles require **nucleation sites**—microscopic rough surfaces, dust particles, glass scratches, or tiny air pockets trapped on the container walls—to collect, form visible spheres, and float to the surface.\n\n---\n\n## Inside the Bottling Plant: The Chill-Carbo Process Step-by-Step\n\nCommercial carbonation requires industrial precision. Modern bottling plants use automated carbonation-chilling systems, commonly referred to as **Carbo-Coolers**, to process thousands of liters per hour. \n\n:::steps Industrial Chill-Carbo Process\n1. Water Purification | Removes impurities, solids, and off-flavors to create a stable liquid base.\n2. Vacuum Deaeration | Strips dissolved oxygen and nitrogen out of the water using vacuum chambers.\n3. Syrup Dosing | Blends deaerated water with concentrated flavor syrup at precise ratios.\n4. Chill-Carbo Cooling | Chills the mixture to 1°C–4°C to maximize gas absorption efficiency.\n5. High-Pressure CO2 Injection | Injects 99.9% pure carbon dioxide gas inside a pressurized vessel.\n:::\n\n### Step 1: Water Purification & Mineral Adjustment\nRaw municipal or well water undergoes multi-stage filtration, reverse osmosis, and chemical balancing. Removing suspended solids, organic matter, and unpredictable minerals ensures that every batch maintains a uniform taste and clean base profile.\n\n### Step 2: Deaeration (Air Removal)\nBefore adding carbon dioxide, factories must strip out dissolved atmospheric gases like oxygen and nitrogen. Water passes through a vacuum chamber or sprays through vacuum deaeration columns. This step is critical for three technical reasons:\n* **Oxidation Prevention**: Removing oxygen stops flavor compounds from breaking down over time, protecting shelf life.\n* **Foaming Prevention**: Trapped air bubbles act as premature nucleation sites, causing wild foaming during the bottling stage.\n* **Gas Efficiency**: Non-condensable atmospheric gases reduce the partial pressure of carbon dioxide, lowering how much gas can dissolve.\n\n### Step 3: Syrup Proportioning / Dosing\nPurified, air-free water is precisely blended with beverage concentrate or syrup containing sweeteners, acids, colorings, and flavor extracts. A standard industrial mix ratio is 5 parts purified water to 1 part concentrated syrup.\n\n### Step 4: Chilling (The \"Chill\" in Chill-Carbo)\nThe blended liquid passes through plate-frame heat exchangers, chilling it down to near-freezing temperatures between **$1^\\circ\\text{C}$ and $4^\\circ\\text{C}$ ($34^\\circ\\text{F}$ to $39^\\circ\\text{F}$)**. Keeping the liquid cold ensures maximum carbon dioxide retention while reducing the overall vessel pressure required during processing.\n\n### Step 5: High-Pressure $\\text{CO}_2$ Injection & Dissolution\nBeverage-grade carbon dioxide gas with a purity of **$\\ge 99.9\\%$** is injected into the liquid inside a pressurized saturation vessel. To force rapid gas absorption, the equipment atomizes the liquid into fine sprays, passes it over stacked plates, or runs it through static mixers. This creates a massive surface contact area between the cold liquid and the pressurized gas. Operating pressures inside these carbonation vessels usually range between **$30\\text{ psi}$ and $60+\\text{ psi}$** ($2\\text{ to }4\\text{ bar}$).\n\n:::stats Carbonation Specs\n99.9% | Minimum purity of beverage-grade carbon dioxide gas used in bottling plants\n1°C to 4°C | Temperature range used to chill beverages during carbon dioxide injection\n30 to 60+ psi | Vessel pressure required to force gas into liquid inside a carbo-cooler\n:::\n\n---\n\n## Counter-Pressure Filling: How Bottles Are Filled Without Exploding\n\nOnce liquid is saturated with gas under high pressure, moving it into an open bottle without losing carbonation presents a major engineering challenge. Pouring pressurized soft drink directly into an open glass bottle at atmospheric pressure would cause the dissolved gas to flash out of solution, creating massive foam and leaving behind a flat drink.\n\nTo solve this, factories use **Isobaric (Counter-Pressure) Filling**.\n\n:::compare Isobaric Filling vs Direct Pouring\nEqualizes container pressure with CO2 before filling | Exposes cold carbonated liquid directly to atmospheric air\nLiquid flows smoothly down bottle walls by gravity | Liquid splashes violently, creating heavy surface turbulence\nRetains targeted carbonation volumes inside beverage | Causes dissolved gas to flash off, leaving drink flat\nVents pressure slowly during the snifting phase | Requires slow, uncontrolled filling to prevent spillover\n:::\n\nThe counter-pressure filling process follows four distinct phases:\n\n1. **Sealing**: The empty bottle or aluminum can is raised against the filler head, creating a gas-tight seal against the valve.\n2. **Pressurization**: The filler opens a gas valve, pumping compressed $\\text{CO}_2$ into the empty container until the air pressure inside matches the pressure of the carbo-cooler vessel.\n3. **Gravity Filling**: With pressures equalized, a liquid valve opens. The carbonated beverage flows down the inner walls of the container by gravity. Because there is no pressure difference, the liquid fills the container smoothly without splashing or foaming, displacing the gas headspace.\n4. **Snifting Phase**: Once full, the liquid valve closes. The filler head slowly vents excess headspace gas to lower the container's internal pressure down to atmospheric level without triggering violent boiling.\n\nImmediately after the snifting phase, mechanical capping turrets apply plastic screw caps, crown caps, or aluminum can lids at high speed to seal the container permanently before gas can escape.\n\n---\n\n## The Engineering of Fizz: From Goli Soda to High-Speed Lines\n\nCarbonation technology has evolved dramatically over centuries, transitioning from manual chemical reactions to automated mass production lines.\n\n:::timeline Evolution of Carbonation Tech\n1767 | Joseph Priestley invents artificial carbonation by suspending water over a beer vat.\n1770s | Torbern Bergman creates an apparatus producing gas by reacting chalk with acid.\n1783 | Johann Jacob Schweppe perfects a hand-pumped compression system for mass production.\n1892 | William Painter patents the Crown Cork cap, making pressurized storage reliable.\n:::\n\nLong before modern automated carbo-coolers dominated global factories, inventors created clever mechanical designs to package pressurized drinks.\n\n### The Codd-Neck Bottle (Goli Soda)\nIntroduced in the late 19th century after being patented by Hiram Codd in 1872, the **Codd-neck bottle**—famously known in India as **Banta** or **Goli Soda**—is a masterclass in low-tech mechanical sealing. \n\n```\n+-------------------------------------------------------------+\n|               CODD-NECK (GOLI SODA) MECHANISM               |\n|                                                             |\n|                      [ Bottle Opening ]                     |\n|                              ||                             |\n|                    +---------||---------+                   |\n|                    |   Rubber Washer    |                   |\n|                    |     (========)     |                   |\n|                    |      /      \\      |                   |\n|                    |     (  Goli  )     | <-- Glass Marble  |\n|                    |      \\ (CO2) /     |     Pushed UP by  |\n|                    |       \\  ^  /      |     Gas Pressure  |\n|                    +--------|   |-------+                   |\n|                             |   |                           |\n|                             |   |                           |\n|                    [ Carbonated Liquid ]                    |\n+-------------------------------------------------------------+\n```\n\nThe heavy glass bottle features a molded neck chamber containing a glass marble (*goli*) and a rubber washer gasket. During manufacturing:\n1. The bottle is filled upside down with carbonated flavored liquid.\n2. High internal gas pressure generated by expanding $\\text{CO}_2$ forces the glass marble upward against the rubber washer at the neck.\n3. The internal gas pressure locks the marble tight against the seal, holding the drink pressurized without an external cap or cork.\n\nTo open a Goli soda, the consumer presses the glass marble downward into the neck chamber using a wooden plunger. This releases the internal pressure with a sharp, iconic pop sound, dropping the marble into a narrow pinched neck ring that keeps it from blocking the liquid while drinking.\n\n```\n+-------------------------------------------------------------+\n|              TRADITIONAL VS MODERN BEVERAGE TECH            |\n|                                                             |\n|   GOLI SODA (Codd-Neck)            HIGH-SPEED CANNING LINE  |\n|   +-----------------------+        +-----------------------+|\n|   | Glass Marble Seal     |        | Seamed Aluminum Lid   ||\n|   | Internal Pressure Lock|        | Isobaric Valve Fill   ||\n|   | Hand-operated Plunger |        | 80,000 Cans / Hour    ||\n|   +-----------------------+        +-----------------------+|\n+-------------------------------------------------------------+\n```\n\n### Regional Flavor Engineering\nIn India, beverage formulation adapted carbonation parameters to fit regional preferences:\n* **Thums Up**: Introduced in 1977 by Parle and later acquired by Coca-Cola in 1993, this iconic cola features a higher carbonation level ($\\sim 3.5\\text{ to }4.0\\text{ volumes}$) combined with a strong, spicy flavor profile featuring notes of cardamom, nutmeg, and cinnamon. The elevated carbonation accentuates the sharp trigeminal nerve bite.\n* **Limca & Gold Spot**: Developed alongside Thums Up in the late 1970s. Limca uses a lower-to-medium carbonation level to maintain a smooth, balanced feel for its cloudy lemon-lime profile.\n* **Bovonto**: A long-standing regional grape soft drink made by Kalimark in Tamil Nadu. Bovonto relies on heavy carbonation to match its robust, sweet berry profile.\n* **Campa Cola**: A key brand created during the domestic beverage expansion of the late 1970s, showcasing early industrial bottling technologies in India.\n\nToday, global industrial equipment suppliers like Krones and Sidel build automated packaging lines capable of carbonating and sealing up to **60,000 to 80,000 bottles or cans per hour** with minimal gas loss.\n\n---\n\n## Debunking Common Soda Myths\n\nUnderstanding liquid science makes it easy to clear up common misconceptions about soft drink fizz.\n\n:::myth\nMyth: Bubbles form spontaneously anywhere inside a liquid.\nFact: Pure, smooth liquids cannot form bubbles out of nowhere. Bubbles almost exclusively form on microscopic rough surfaces, dust particles, or container micro-scratches called nucleation sites.\n:::\n\n* **Myth: Open soda goes flat because carbon dioxide turns into oxygen.**\n  * **Fact**: Carbon dioxide never turns into oxygen. When a bottle is opened, the gas pressure above the liquid drops to atmospheric pressure. Following Henry's Law, the dissolved $\\text{CO}_2$ slowly unbinds from water molecules, turns back into gas bubbles, and escapes into the surrounding room air until the drink reaches equilibrium with the atmosphere.\n* **Myth: Cold soda loses its fizz faster than warm soda.**\n  * **Fact**: Cold liquid retains gas much better than warm liquid due to lower molecular kinetic energy. A warm soft drink loses its dissolved $\\text{CO}_2$ far faster once uncapped because the gas molecules have enough energy to break out of solution rapidly.\n\n---\n\n## The Bottom Line\n\nSoft drink carbonation is much more than adding bubbles to water. It is a carefully managed balance of gas laws, temperature control, and precision bottling engineering. By chilling liquids down to near-freezing temperatures, applying high carbon dioxide pressure, and filling bottles under equalized counter-pressure, modern factories lock in that crisp chemical bite from the plant floor right to your first sip.",
+ "faq": [
+  {
+   "q": "Why does warm soft drink bubble so violently when opened?",
+   "a": "Gas solubility decreases as temperature rises because warmer water molecules have higher kinetic energy. In a warm soft drink, dissolved carbon dioxide breaks free from liquid molecules rapidly. When you open the cap and lower the internal pressure, the unstable gas rapidly exits solution, forming massive bursts of foam."
+  },
+  {
+   "q": "How does Henry's Law apply to beverage carbonation?",
+   "a": "Henry's Law states that gas solubility in liquid is directly proportional to the partial pressure of that gas above the liquid. Bottling factories pump carbon dioxide into sealed tanks at high pressures (30 to 60+ psi), forcing larger amounts of gas to dissolve into the liquid than would occur at atmospheric pressure."
+  },
+  {
+   "q": "What is counter-pressure filling in bottling plants?",
+   "a": "Counter-pressure or isobaric filling equalizes the gas pressure inside an empty bottle with the pressure of the supply tank before pouring liquid. By eliminating pressure differences during filling, the cold carbonated beverage flows smoothly down the container walls by gravity without turbulent splashing or losing dissolved carbon dioxide gas."
+  },
+  {
+   "q": "Why does Goli soda use a glass marble instead of a cap?",
+   "a": "Goli soda uses a Codd-neck bottle designed so that pressurized carbon dioxide gas pushes an internal glass marble upward against a rubber washer gasket in the bottleneck. The high gas pressure seals the bottle from the inside, eliminating the need for external metal caps or cork stoppers."
+  },
+  {
+   "q": "Is the fizz in soft drinks just physical bubbles popping?",
+   "a": "No, fizz is primarily a chemical sensory reaction. Dissolved carbon dioxide reacts with water to form weak carbonic acid. Carbonic acid activates TRPV1 pain and temperature receptors on your tongue via the trigeminal nerve, sending signals to the brain that create a distinct, cooling sensory bite."
+  }
+ ],
+ "image_alt": "Industrial beverage carbo-cooler system injecting carbon dioxide gas into chilled liquid inside a stainless steel bottling facility",
+ "sources": [
+  {
+   "title": "Carbon Dioxide Compound Summary - PubChem",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Carbon-dioxide"
+  },
+  {
+   "title": "NIST Chemistry WebBook - National Institute of Standards and Technology",
+   "url": "https://webbook.nist.gov/"
+  },
+  {
+   "title": "Food Ingredients & Packaging - U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/food/food-ingredients-packaging"
+  },
+  {
+   "title": "Beverage Industry Resources - American Beverage Association",
+   "url": "https://www.americanbeverage.org/"
+  }
+ ],
+ "images": [
+  {
+   "file": "how-carbonation-works-in-soft-drinks-the-tech-behind-the-fizz-1",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "The Science of Carbonation: Pressure, Temperature, and Physics",
+   "caption": "A chilled glass bottle pouring sparkling carbonated water with visible gas bubbles rising inside the liquid.",
+   "alt": "A chilled glass bottle pouring sparkling carbonated water with visible gas bubbles rising inside the liquid.",
+   "credit": "Photo: alleksana / Pexels",
+   "credit_url": "https://www.pexels.com/photo/photo-of-person-pouring-soft-drinks-on-glass-4113681/"
+  },
+  {
+   "file": "how-carbonation-works-in-soft-drinks-the-tech-behind-the-fizz-2",
+   "w": 1200,
+   "h": 1183,
+   "after_heading": "The Chemical Bite: Why Carbonated Drinks Tingle",
+   "caption": "An artistic representation of carbonic acid molecules interacting with nerve receptors on a human tongue surface.",
+   "alt": "An artistic representation of carbonic acid molecules interacting with nerve receptors on a human tongue surface.",
+   "credit": "Photo: Leo Freire / Pexels",
+   "credit_url": "https://www.pexels.com/photo/microscopic-view-of-plant-cells-in-onion-root-36372297/"
+  },
+  {
+   "file": "how-carbonation-works-in-soft-drinks-the-tech-behind-the-fizz-3",
+   "w": 1200,
+   "h": 901,
+   "after_heading": "Inside the Bottling Plant: The Chill-Carbo Process Step-by-Step",
+   "caption": "Stainless steel mixing tanks and pressure pipes inside a automated beverage carbonation processing facility.",
+   "alt": "Stainless steel mixing tanks and pressure pipes inside a automated beverage carbonation processing facility.",
+   "credit": "Photo: ravencrow BI / Pexels",
+   "credit_url": "https://www.pexels.com/photo/modern-beverage-bottling-factory-interior-38336747/"
+  },
+  {
+   "file": "how-carbonation-works-in-soft-drinks-the-tech-behind-the-fizz-4",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "Counter-Pressure Filling: How Bottles Are Filled Without Exploding",
+   "caption": "A modern industrial counter-pressure filling nozzle sealing over a glass bottle neck while pouring liquid.",
+   "alt": "A modern industrial counter-pressure filling nozzle sealing over a glass bottle neck while pouring liquid.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "how-carbonation-works-in-soft-drinks-the-tech-behind-the-fizz-5",
+   "w": 1200,
+   "h": 773,
+   "after_heading": "The Engineering of Fizz: From Goli Soda to High-Speed Lines",
+   "caption": "A vintage Indian Goli soda bottle showing the internal glass marble wedged tight against the neck rubber washer.",
+   "alt": "A vintage Indian Goli soda bottle showing the internal glass marble wedged tight against the neck rubber washer.",
+   "credit": "Photo: Magda Ehlers / Pexels",
+   "credit_url": "https://www.pexels.com/photo/close-up-of-empty-glass-bottles-in-crate-35285835/"
+  },
+  {
+   "file": "how-carbonation-works-in-soft-drinks-the-tech-behind-the-fizz-6",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "Debunking Common Soda Myths",
+   "caption": "A clear glass filled with cold cola showing tiny carbonation bubbles nucleating along the inner glass wall.",
+   "alt": "A clear glass filled with cold cola showing tiny carbonation bubbles nucleating along the inner glass wall.",
+   "credit": "Photo: alleksana / Pexels",
+   "credit_url": "https://www.pexels.com/photo/glasses-with-iced-cola-4113653/"
+  }
+ ],
+ "cover": "how-carbonation-works-in-soft-drinks-the-tech-behind-the-fizz-cover",
+ "word_count": 2352,
+ "review": {
+  "accuracy": 10,
+  "helpfulness": 10,
+  "readability": 9,
+  "originality": 9,
+  "safety": 10
+ },
+ "author": "Bibekananda Patra"
+}
