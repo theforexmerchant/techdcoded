@@ -1,0 +1,166 @@
+{
+ "slug": "how-google-tracks-location-without-gps-the-tech-explained",
+ "date": "2026-12-30",
+ "time": "02:42",
+ "updated": "2026-12-30",
+ "title": "How Google Tracks Location Without GPS: The Tech Explained",
+ "meta_description": "Wondering how Google tracks location without GPS? Learn how Wi-Fi signals, cell towers, and Bluetooth beacons pinpoint your device with high accuracy.",
+ "category": "Everyday Tech Science",
+ "idea": "Why Google Knows Where You Are",
+ "source": "idea-bank",
+ "primary_keyword": "how Google tracks location without GPS",
+ "secondary_keywords": [
+  "how Google Maps works without GPS",
+  "Wi-Fi location tracking explained",
+  "cell tower trilateration",
+  "Bluetooth beacon positioning",
+  "network location provider",
+  "Android location accuracy"
+ ],
+ "tldr": "Google determines your device's position without satellite GPS by scanning nearby Wi-Fi network IDs, cellular tower signals, and Bluetooth beacons. Your phone sends these radio signals to Google’s servers, which cross-reference them against a massive global database of mapped wireless coordinates to calculate your exact position using geometric calculations.",
+ "key_takeaways": [
+  "Smartphones continuously detect invisible Wi-Fi router IDs (BSSIDs) and cellular tower codes even when GPS is turned off.",
+  "Google’s Network Location Provider converts signal strength and timing into distance measurements using trilateration.",
+  "Wi-Fi scanning provides medium accuracy (10–40 metres), while indoor Bluetooth beacons can achieve precision down to 1–5 metres.",
+  "Millions of Android devices act as passive crowd-sensors to keep Google’s database of global router locations continuously updated.",
+  "Background Wi-Fi scanning on Android can search for location data even if you toggle off user-facing Wi-Fi in quick settings."
+ ],
+ "body_md": "Imagine stepping off the underground platform at the Rajiv Chowk station on the Delhi Metro. Surrounded by thick layers of reinforced concrete and subterranean earth, your smartphone is completely cut off from GPS satellites orbiting thousands of kilometres above in space. Yet, when you launch Google Maps to find the right exit, a blue dot instantly appears on your screen, accurately displaying where you stand. \n\nEven if you manually turn off your phone’s GPS receiver to save battery, Google can still map your position across crowded urban streets, indoor shopping malls, and basement parking lots. It accomplishes this feat not by reaching up into space, but by listening to the invisible mesh of radio signals hovering all around you on the ground.\n\n:::didyouknow\nGPS receivers in smartphones require an unobstructed line of sight to orbiting satellites. Indoors, inside concrete tunnels, or under dense tree cover, satellite signals weaken or vanish entirely, forcing your phone to rely on ground-based radio signals.\n:::\n\n## The Science of Terrestrial Positioning\n\nTraditional satellite navigation relies on Global Navigation Satellite Systems (GNSS), such as America's GPS, to calculate your location. Satellites broadcast precise time signals, and your phone calculates its distance from them based on how long those radio signals take to reach your device. However, satellite signals are notoriously fragile. High-rise concrete buildings create \"urban canyons\" that block satellite visibility, while indoor structures stop satellite signals cold.\n\nTo solve this, modern operating systems rely on **terrestrial positioning systems**—techniques that measure radio frequency signals generated right here on Earth. Instead of relying on a single satellite array, Google combines three distinct terrestrial radio technologies into a unified hybrid positioning system:\n\n1. **Ambient Wi-Fi Access Points:** Constant radio beacons emitted by residential and commercial internet routers.\n2. **Cellular Base Stations:** Mobile phone towers broadcasting coverage sectors for voice and data.\n3. **Bluetooth Low Energy (BLE) Beacons:** Short-range radio transmitters placed inside commercial spaces and transit hubs.\n\nBy shifting the heavy lifting from satellite receivers to these terrestrial signals, your phone achieves what engineers call a faster **Time to First Fix** (TTFF). Instead of waiting up to a minute for satellite connections, your device pinpoints your location almost instantaneously while consuming significantly less battery power.\n\n:::compare Satellite GPS vs Terrestrial Positioning\nGPS (Satellites) | Terrestrial Signals (Wi-Fi, Cellular, BLE)\nWorks best outdoors with open sky views | Works indoors, underground, and in dense urban canyons\nTypical accuracy: 3 to 10 metres | Accuracy: 1 to 500 metres (depending on signal type)\nHigher battery drain during signal lock | Lower battery consumption than active satellite scanning\nRequires satellite lock (slower TTFF) | Near-instant location fix using nearby radio networks\n:::\n\n## Signal 1: How Wi-Fi Access Points Reveal Your Location\n\nThe primary pillar of non-GPS positioning is the **Wi-Fi Positioning System (WPS)**. You do not need to be connected to a Wi-Fi network, nor do you need to know its password, for your phone to use it for location tracking.\n\nEvery Wi-Fi router constantly broadcasts tiny radio packets called **beacon frames**. These broadcasts happen automatically around 10 times every second. Inside each beacon frame is a piece of hardware identification data known as the **Basic Service Set Identifier (BSSID)**, which is essentially the unique Media Access Control (MAC) address of that specific router's network interface.\n\n:::keyterm BSSID (Basic Service Set Identifier)\nThe unique hardware identification code assigned to a specific Wi-Fi router or access point. Unlike the network name (SSID) you type to log in, a BSSID is a permanent identifier broadcast by the device's radio hardware.\n:::\n\nAs you walk down a street, your phone’s radio receiver acts as a passive listener, gathering the BSSIDs of every router within range. Alongside each unique identifier, your phone measures the **Received Signal Strength Indication (RSSI)**—a metric showing how strong or weak that router's signal is when it reaches your antenna.\n\nIf you are standing close to a router, its RSSI value is high; as you walk away, the signal decays predictably. Android systems include a feature known as **Wi-Fi Scanning**, which allows location services to perform these passive radio scans in the background, even if you have toggled off user-facing Wi-Fi in your quick settings menu.\n\n:::myth\nMyth: Turning off Wi-Fi in your phone's quick settings stops Google from using Wi-Fi networks to track your location.\nFact: Unless you specifically disable background \"Wi-Fi Scanning\" inside your system's deeper location settings, Android continues scanning nearby BSSIDs to maintain location accuracy.\n:::\n\n## Signal 2: Cell Towers and Mobile Multilateration\n\nWhen Wi-Fi signals are sparse—such as along rural highways or open farmlands—Google relies on cellular network towers. Your mobile phone maintains continuous radio contact with nearby base stations operated by carriers to handle incoming calls and mobile data. Even when sitting idle in your pocket, your phone pings these towers constantly.\n\nEvery cellular antenna sector emits distinct technical identification codes:\n* **Mobile Country Code (MCC):** Identifies the country (e.g., India).\n* **Mobile Network Code (MNC):** Identifies the network carrier (such as Jio, Airtel, or Vi).\n* **Location Area Code (LAC):** Identifies a localized cluster of base stations.\n* **Cell ID (CID):** A unique number assigned to an individual antenna sector on a specific tower.\n\n:::keyterm Multilateration\nA mathematical technique used to calculate a device's location by measuring the difference in signal properties (such as signal strength, time delay, or phase) from three or more fixed signal transmitters at known positions.\n:::\n\nGoogle uses two distinct methods to convert cell tower data into geographic coordinates:\n\n1. **Cell ID Lookup:** This basic method identifies the single main tower antenna your phone is currently communicating with. It estimates your position as a broad zone centered on that tower. Because a rural cell tower can cover an area spanning several kilometres, this method offers low accuracy.\n2. **Multilateration:** In areas where your phone detects signals from three or more overlapping cell towers, positioning engines apply **multilateration**. By measuring the RSSI, timing advance (how long a signal takes to travel to and from the tower), and phase delay across multiple towers, the system draws overlapping distance arcs. The point where these geometric arcs intersect defines the outer boundary of your location.\n\n| Positioning Technology | Typical Signal Source | Indoors / Tunnels? | Average Location Accuracy |\n| :--- | :--- | :--- | :--- |\n| **GPS / GNSS** | Medium Earth Orbit Satellites | No (Requires open sky) | High (3 to 10 metres) |\n| **Wi-Fi Positioning (WPS)** | Commercial & Residential Routers | Yes | Medium-High (10 to 40 metres) |\n| **Bluetooth Beacons (BLE)** | Battery Beacons (iBeacon/Eddystone) | Yes | Micro-level (1 to 5 metres) |\n| **Cell Tower (City)** | Urban Cellular Base Stations | Partial | Low-Medium (100 to 500 metres) |\n| **Cell Tower (Rural)** | High-power Rural Towers | Partial | Low (2 to 5+ kilometres) |\n\n## Signal 3: Bluetooth Beacons for Micro-Precision\n\nWhen you walk through large enclosed spaces—such as international airports, transit hubs, or modern shopping centers—neither cell towers nor traditional Wi-Fi offer sub-meter accuracy. Here, **Bluetooth Low Energy (BLE)** beacons take over.\n\nCommercial operators deploy small, battery-powered BLE transmitters using standardized data formats like Apple’s **iBeacon** or Google’s **Eddystone** protocols. These tiny beacons do not connect to your phone or read your personal data; instead, they act like mini radio lighthouses, continuously broadcasting two critical pieces of information:\n* A fixed hardware identifier code.\n* A calibrated transmission power value, known as **Tx Power at 1 metre** (the exact signal strength the beacon emits measured at a distance of one metre).\n\n```\n[ BLE Beacon ] ---> Broadcasts ID + Calibrated Tx Power at 1m\n                           |\n                     (Signal Loss over distance)\n                           |\n                           v\n               [ Smartphone Listener ]\n  Calculates Proximity: Immediate (<1m) | Near (1-3m) | Far (3-10m+)\n```\n\nWhen your smartphone detects a BLE beacon, it compares the received signal strength against the beacon's known Tx Power. Using a mathematical formula known as the **path loss model**, the operating system estimates physical distance based on how much the radio signal faded during transit. \n\nThe system categorizes your proximity into clear zones:\n* **Immediate Range:** Less than 1 metre away (e.g., standing directly in front of a specific retail counter).\n* **Near Range:** 1 to 3 metres away.\n* **Far Range:** 3 to 10+ metres away.\n\nBy picking up signals from multiple BLE beacons positioned around an indoor hall, your device uses indoor **trilateration** to map your position down to individual store aisles.\n\n## The Brains: How Google’s Servers Calculate Your Blue Dot\n\nScanning nearby radio waves is only half the battle. A list of random Wi-Fi BSSIDs, cell tower IDs, and signal strengths is useless without a central system to translate those codes into map coordinates. This process is handled by a software service called the **Google Network Location Provider (NLP)**.\n\n:::steps How Non-GPS Location Works\n1. Signal Scanning | Your phone silently scans nearby Wi-Fi BSSIDs, Cell IDs, and BLE beacons.\n2. Telemetry Packet | The OS bundles these radio IDs and their signal strengths (RSSI) into a data package.\n3. Server Request | The packet is sent over mobile data (4G/5G) to the Google Network Location Provider API.\n4. Database Lookup | Google's server checks its global database for the latitude/longitude of those radio sources.\n5. Geometric Trilateration | The server calculates overlapping signal circles to find the exact point of intersection.\n6. Blue Dot Output | The server sends back your latitude, longitude, and an accuracy radius to display on Google Maps.\n:::\n\nWhen geometric calculations alone aren't enough, Google applies a technique called **Signal Fingerprinting**. In heavily mapped areas, radio waves bounce off concrete walls and metallic structures, creating unique interference patterns. \n\nGoogle’s servers maintain \"radio grids\" of these patterns. Instead of calculating raw distances, the NLP server compares the precise combination of signal strengths your phone detects against its database of stored signal signatures, matching your location to a specific grid coordinate.\n\n:::stats Scale of Global Location Engineering\n>1 Billion | Monthly active Google Maps users worldwide\n2 Billion | Active Android devices feeding location data globally\n800 to 1,500 feet | Altitude range used by aerial photography planes for high-density mapping\n:::\n\n## Building the Map: How Google Mapped the World's Signals\n\nThis entire location system depends on one critical foundation: Google must already know the exact latitude and longitude of millions of Wi-Fi routers and cellular towers across the globe. How did Google build this massive database?\n\nThe short answer is **crowdsourcing**, driven by a \"phone-as-a-sensor\" model. Every time an Android user moves around with both their satellite GPS and Wi-Fi/cellular radios enabled, their phone silently works as a mapping node. \n\n```\n[ Phone outdoors with GPS ON ]\n       |\n       +---> Receives clear Satellite GPS Coordinates\n       +---> Scans visible Wi-Fi BSSIDs & Cell Tower IDs\n       |\n       v\n[ Anonymous Telemetry Upload ] ---> [ Google Central Signal Database ]\n```\n\nThe device packages its precise GPS location alongside the BSSIDs and signal strengths of all visible Wi-Fi routers and cell towers in the area. It then securely sends this anonymous data package back to Google's database. As millions of users walk and drive through cities every day, Google's map of global radio signals continuously updates itself, automatically detecting when routers move or cell towers change.\n\nHistorically, Google also collected this data manually. Vehicle-mounted camera arrays capturing panoramic images for **Google Street View** were equipped with specialized radio receivers that logged public Wi-Fi networks and BSSIDs as the cars drove down public streets.\n\n:::tip How to Opt Out Your Wi-Fi Router\nIf you run a home or business Wi-Fi network and do not want Google to index your router's location in its global database, you can opt out manually. Simply append the tag `_nomap` to the end of your Wi-Fi network name (SSID). For example, renaming your network from `MyHomeWi-Fi` to `MyHomeWi-Fi_nomap` instructs Google's systems to drop your router's BSSID from its mapping index.\n:::\n\n## Real-World Tech: From Delhi Metro to Quick-Commerce Delivery\n\nNon-GPS positioning systems are essential for everyday digital services in complex environments.\n\n### Underground Transit Systems\nIn underground rail networks like the Delhi Metro, Bengaluru's Namma Metro, or the Mumbai Metro, high-frequency satellite signals cannot penetrate deep concrete tunnels. To keep cellular devices connected and located, mobile operators (such as Jio, Airtel, and Vi) install underground **Distributed Antenna Systems (DAS)** along platform walls and tunnels. \n\nGoogle Maps reads signals from these DAS nodes combined with public platform Wi-Fi access points. This allows the app to update your position accurately while you wait for a train far below ground level.\n\n:::warning Navigation in Underground Transit\nBecause underground positioning relies entirely on stationary platform antennas and Wi-Fi networks, your location accuracy may briefly drop while traveling at high speeds between stations where antenna density is low.\n:::\n\n### Dense Urban Canyons\nIn historical urban centers with tight, winding lanes—such as Chandni Chowk in Old Delhi or the narrow corridors of Varanasi—tall masonry buildings create severe satellite \"shadows.\" Satellite signals reflect off building walls, creating a distortion called multipath interference. \n\nHowever, because these commercial districts host hundreds of high-density consumer broadband Wi-Fi routers in close quarters, Google's Network Location Provider easily bypasses satellite shadows, using dense BSSID mapping to pinpoint your position block by block.\n\n```\nSatellite Signals   --->  [ Tall Buildings Block GPS ] (Satellite Shadow)\n                                 |\nWi-Fi Signals       --->  [ Dense Residential Routers Broadcast BSSIDs ]\n                                 |\nResult              --->  Google Maps pinpoints location via WPS\n```\n\n### Indian Quick-Commerce and Logistics\nIndian hyper-local delivery apps like Swiggy, Zomato, Zepto, and Blinkit rely heavily on non-GPS location data. When a delivery agent enters a multi-story apartment complex or an enclosed shopping center to collect or drop off an order, satellite signals often drop out. \n\nBy utilizing background Wi-Fi scanning and cell tower multilateration, the delivery application continues to track courier telemetry smoothly. This allows dispatch algorithms to update estimated arrival times without interruption, even when couriers navigate covered parking basements or concrete elevator shafts.\n\n## A Brief History of Non-GPS Mobile Location\n\nThe transition from pure satellite navigation to ground-based signal mapping was shaped by a series of key technological developments:\n\n:::timeline Evolution of Terrestrial Location Tech\n2004 | Google acquires ZipDash (September) to analyze mobile traffic, followed by Where 2 Technologies and Keyhole (October), forming the technical foundation for digital mapping.\n2005 | Google Maps officially launches as a web application in February, bringing interactive mapping to mainstream web browsers.\n2007 | Google Maps for Mobile 2.0 launches on November 28, introducing the beta \"My Location\" feature—estimating position using cell towers and Wi-Fi without needing GPS hardware.\n2008 | Google Maps officially launches in India. In September, the first commercial Android handset debuts, integrating native network location services.\n2012 | French mapping firm Bottin Cartographer sues Google over free mapping APIs (later overturned on appeal). Privacy advocate Malte Spitz publicizes 35,830 lines of cellular location logs retained by Deutsche Telekom, highlighting how cell towers track movements without GPS.\n2015 | Google Photos launches in May, introducing computer-vision capabilities that recognize visual landmarks (such as the Eiffel Tower) to infer photo locations without geo-location metadata.\n:::\n\n## The Bottom Line\n\nYour smartphone is far more than a simple GPS receiver. It functions as an advanced terrestrial radio scanner, constantly interpreting an invisible landscape of Wi-Fi signals, cellular tower pings, and Bluetooth beacons. \n\nBy collecting these everyday radio signals and processing them through the Google Network Location Provider, your device bypasses physical walls and dense urban obstacles. Whether you are navigating underground subway tunnels or placing a quick-commerce order from deep inside an apartment block, Google’s terrestrial positioning technology ensures your location remains accurately mapped—even when the sky is completely out of view.",
+ "faq": [
+  {
+   "q": "Does Google track my location if I turn off GPS on my phone?",
+   "a": "Yes. Turning off GPS disables satellite navigation, but your phone can still determine your location. Google uses its Network Location Provider to read nearby Wi-Fi network IDs (BSSIDs), cell tower signals, and Bluetooth beacons, matching them against its signal database to calculate your position."
+  },
+  {
+   "q": "How does Wi-Fi location tracking work if I am not connected to any network?",
+   "a": "Your phone does not need to connect to a Wi-Fi network or know its password to use it for location. Wi-Fi routers constantly broadcast public beacon packets containing their unique MAC address (BSSID). Your phone simply listens to these passive signals and measures their strength to estimate distance."
+  },
+  {
+   "q": "Why is my location dot in Google Maps surrounded by a light blue circle?",
+   "a": "The light blue circle represents Google’s location accuracy margin. A smaller circle means high accuracy (such as open-sky GPS or dense Wi-Fi), while a larger circle indicates lower accuracy (such as single cell tower tracking in rural areas), showing the estimated region where your phone is located."
+  },
+  {
+   "q": "Can I prevent my home Wi-Fi router from being used by Google for location tracking?",
+   "a": "Yes. Google provides an official opt-out mechanism for router owners. By adding the suffix `_nomap` to your Wi-Fi network's broadcast name (SSID)—for example, changing your network name to `HomeNetwork_nomap`—Google’s location indexing system will ignore your router's BSSID during crowdsourced signal updates."
+  },
+  {
+   "q": "Does non-GPS location tracking drain more phone battery than satellite GPS?",
+   "a": "No, non-GPS positioning generally uses significantly less battery power than GPS. Satellite GPS chips require continuous high-power radio processing to lock onto weak satellite signals from space. In contrast, scanning local Wi-Fi and cell signals uses your phone's existing cellular and Wi-Fi radios, conserving power."
+  }
+ ],
+ "image_alt": "Illustration of a smartphone receiving Wi-Fi, cell tower, and Bluetooth signals in a city to determine its location without GPS.",
+ "sources": [
+  {
+   "title": "Google Maps - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Google_Maps"
+  },
+  {
+   "title": "Mobile phone tracking - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mobile_phone_tracking"
+  },
+  {
+   "title": "Google Photos - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Google_Photos"
+  },
+  {
+   "title": "How Google uses location information – Privacy & Terms – Google",
+   "url": "https://policies.google.com/technologies/location-data"
+  },
+  {
+   "title": "Manage your location settings – Google Account Help",
+   "url": "https://support.google.com/accounts/answer/3467281"
+  },
+  {
+   "title": "Location & context awareness – Android Developers",
+   "url": "https://developer.android.com/develop/sensors-and-location/location"
+  }
+ ],
+ "images": [
+  {
+   "file": "how-google-tracks-location-without-gps-the-tech-explained-1",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "The Science of Terrestrial Positioning",
+   "caption": "A smartphone standing in a modern urban street receiving incoming radio wave arcs from nearby Wi-Fi routers and cell towers.",
+   "alt": "A smartphone standing in a modern urban street receiving incoming radio wave arcs from nearby Wi-Fi routers and cell towers.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "how-google-tracks-location-without-gps-the-tech-explained-2",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "Signal 1: How Wi-Fi Access Points Reveal Your Location",
+   "caption": "A home Wi-Fi router broadcasting invisible radio signal concentric circles toward a smartphone passing outside a residential window.",
+   "alt": "A home Wi-Fi router broadcasting invisible radio signal concentric circles toward a smartphone passing outside a residential window.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "how-google-tracks-location-without-gps-the-tech-explained-3",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "Signal 2: Cell Towers and Mobile Multilateration",
+   "caption": "Three mobile phone towers sending intersecting circular signal arcs to pinpoint a single smartphone at their point of intersection.",
+   "alt": "Three mobile phone towers sending intersecting circular signal arcs to pinpoint a single smartphone at their point of intersection.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "how-google-tracks-location-without-gps-the-tech-explained-4",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "Signal 3: Bluetooth Beacons for Micro-Precision",
+   "caption": "A small plastic Bluetooth beacon mounted discreetly on a wall inside a bustling retail shopping mall corridor.",
+   "alt": "A small plastic Bluetooth beacon mounted discreetly on a wall inside a bustling retail shopping mall corridor.",
+   "credit": "Photo: stelios ΒΚ / Pexels",
+   "credit_url": "https://www.pexels.com/photo/modern-shopping-mall-with-busy-escalator-40123456/"
+  },
+  {
+   "file": "how-google-tracks-location-without-gps-the-tech-explained-5",
+   "w": 1024,
+   "h": 1024,
+   "after_heading": "The Brains: How Google’s Servers Calculate Your Blue Dot",
+   "caption": "Technical diagram showing data packets transferring from a smartphone through cell networks to cloud database servers.",
+   "alt": "Technical diagram showing data packets transferring from a smartphone through cell networks to cloud database servers.",
+   "credit": "AI illustration: TechDcoded"
+  },
+  {
+   "file": "how-google-tracks-location-without-gps-the-tech-explained-6",
+   "w": 1200,
+   "h": 899,
+   "after_heading": "Building the Map: How Google Mapped the World's Signals",
+   "caption": "A mapping vehicle equipped with a roof-mounted camera array driving down an urban avenue capturing mapping data.",
+   "alt": "A mapping vehicle equipped with a roof-mounted camera array driving down an urban avenue capturing mapping data.",
+   "credit": "Photo: tommy picone / Pexels",
+   "credit_url": "https://www.pexels.com/photo/urban-street-surveillance-with-traffic-cars-30546988/"
+  },
+  {
+   "file": "how-google-tracks-location-without-gps-the-tech-explained-7",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "Real-World Tech: From Delhi Metro to Quick-Commerce Delivery",
+   "caption": "Commuters on a concrete underground metro platform holding smartphones while waiting for an incoming subway train.",
+   "alt": "Commuters on a concrete underground metro platform holding smartphones while waiting for an incoming subway train.",
+   "credit": "Photo: Crab Lens / Pexels",
+   "credit_url": "https://www.pexels.com/photo/man-in-black-jacket-standing-behind-the-yellow-line-while-waiting-for-the-train-11932252/"
+  },
+  {
+   "file": "how-google-tracks-location-without-gps-the-tech-explained-8",
+   "w": 1200,
+   "h": 800,
+   "after_heading": "A Brief History of Non-GPS Mobile Location",
+   "caption": "A historic early-generation mobile smartphone displaying an early digital map application on its screen.",
+   "alt": "A historic early-generation mobile smartphone displaying an early digital map application on its screen.",
+   "credit": "Photo: William Hadley / Pexels",
+   "credit_url": "https://www.pexels.com/photo/smartphone-gps-navigation-on-car-dashboard-30954662/"
+  }
+ ],
+ "cover": "how-google-tracks-location-without-gps-the-tech-explained-cover",
+ "word_count": 2600,
+ "review": {
+  "accuracy": 8,
+  "helpfulness": 7,
+  "readability": 9,
+  "originality": 8,
+  "safety": 10
+ },
+ "author": "Bibekananda Patra"
+}
